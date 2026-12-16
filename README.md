@@ -4,7 +4,6 @@
 
 <ul>
   <li>Cyber Security Professional 👨‍💻</li>
-  <li>undergraduate @ SLIIT</li>
 </ul>
 
 ## Languages & Tools
