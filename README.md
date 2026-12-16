@@ -3,7 +3,7 @@
 <!--[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashwin-sriskantha)-->
 
 <ul>
-  <li>Cyber Security Enthusiast 👨‍💻</li>
+  <li>Cyber Security Professional 👨‍💻</li>
   <li>undergraduate @ SLIIT</li>
 </ul>
 
